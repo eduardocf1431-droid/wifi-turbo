@@ -208,11 +208,20 @@ input:focus{outline:2px solid var(--green);outline-offset:2px}
         await navigator.clipboard.writeText(report); alert("Relatório copiado! Você pode colar em uma mensagem.");
       } else { window.prompt("Copie seu relatório:",report); }
     }catch(error){
-      if(error && error.name !== "AbortError") window.prompt("Copie seu relatório:",report);
-    }
+  }if(error && error.name !== "AbortError") window.prompt("Copie seu relatório:",report);
+    
   });
   render();
 })();
 </script>
 </body>
 </html>
+<section style="background:#171717;color:white;padding:20px;border-radius:15px;margin:20px 0;text-align:center">
+  <h2>Wi-Fi Turbo Premium</h2>
+  <p>Tenha histórico completo e relatórios dos seus testes!</p>
+  <h2>R$ 4,90/mês</h2>
+  <button onclick="alert('Em breve! A assinatura Premium estará disponível.')"
+  style="background:#00c853;color:white;padding:12px 22px;border:0;border-radius:10px;font-weight:bold">
+    Seja Premium
+  </button>
+</section>
